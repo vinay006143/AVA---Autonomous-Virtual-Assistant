@@ -1,0 +1,6 @@
+{
+  "name": "AVA - Autonomous Virtual Assistant",
+  "description": "An Agentic AI-powered productivity companion that helps you manage tasks, goals, habits, and financial deadlines with smart planning and coaching.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
